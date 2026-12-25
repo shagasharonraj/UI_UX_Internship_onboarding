@@ -58,5 +58,7 @@ The exported design image is named "Hello_World.png".
 This project served as my first practical UI/UX design exercise. It helped me become familiar with Figma and understand the basic process of creating a simple mobile interface.
 
 Internship Area: UI/UX Design
+
 Project: Hello World
+
 Design Tool: Figma
